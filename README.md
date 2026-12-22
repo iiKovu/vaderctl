@@ -48,4 +48,6 @@ with `restore`.
 I only have a Vader 4 Pro with firmware 6.9.3.3, so that's all I've tested. What I know about the
 protocol is in [PROTOCOL.md](PROTOCOL.md).
 
-Not affiliated with Flydigi.
+## License
+
+GPL-2.0-or-later. Not affiliated with Flydigi.
